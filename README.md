@@ -10,7 +10,7 @@ A 1-bit binary adder implemented using XOR and AND logic gates, responsible for 
 
 **Circuit:**
 
-![1-bit adder circuit](images/1_bit.webp)
+![1-bit adder circuit](images/1_bit.jpg)
 
 **Simulation:**
 
@@ -24,7 +24,7 @@ A 2-bit binary adder built by combining logic gates to perform binary addition a
 
 **Circuit:**
 
-![2-bit adder circuit](images/2_bit.webp)
+![2-bit adder circuit](images/2_bit.jpg)
 
 **Simulation:**
 
@@ -38,11 +38,11 @@ A 4-bit binary adder designed using multiple TTL logic integrated circuits. The 
 
 **Addition circuit:**
 
-![4-bit adder circuit](images/4_bit_sum.webp)
+![4-bit adder circuit](images/4_bit_sum.jpg)
 
 **Display circuit:**
 
-![4-bit adder display circuit](images/4_bit_disp.webp)
+![4-bit adder display circuit](images/4_bit_disp.jpg)
 
 **Simulation:**
 
