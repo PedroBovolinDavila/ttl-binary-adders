@@ -69,14 +69,13 @@ The projects use digital logic components from the TTL 74LS family, including:
 ttl-binary-adders/
 ├── README.md
 ├── images/
-│   ├── 1_bit.webp
-│   ├── 2_bit.webp
-│   ├── 4_bit_sum.webp
-│   └── 4_bit_disp.webp
-└── gifs/
-    ├── 1_bit.gif
-    ├── 2_bit.gif
-    └── 4_bit.gif
+│   ├── 1_bit.jpg
+│   ├── 2_bit.jpg
+│   ├── 4_bit_sum.jpg
+│   ├── 4_bit_disp.jpg
+│   ├── 1_bit.gif
+│   ├── 2_bit.gif
+│   └── 4_bit.gif
 ```
 
 ## About
