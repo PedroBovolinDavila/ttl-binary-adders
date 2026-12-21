@@ -14,7 +14,7 @@ A 1-bit binary adder implemented using XOR and AND logic gates, responsible for 
 
 **Simulation:**
 
-![1-bit adder simulation](gifs/1_bit.gif)
+![1-bit adder simulation](images/1_bit.gif)
 
 ---
 
@@ -28,7 +28,7 @@ A 2-bit binary adder built by combining logic gates to perform binary addition a
 
 **Simulation:**
 
-![2-bit adder simulation](gifs/2_bit.gif)
+![2-bit adder simulation](images/2_bit.gif)
 
 ---
 
@@ -46,7 +46,7 @@ A 4-bit binary adder designed using multiple TTL logic integrated circuits. The 
 
 **Simulation:**
 
-![4-bit adder simulation](gifs/4_bit.gif)
+![4-bit adder simulation](images/4_bit.gif)
 
 ---
 
